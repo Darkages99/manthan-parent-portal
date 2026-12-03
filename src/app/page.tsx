@@ -200,6 +200,15 @@ function LandingForm() {
           Parent Portal
         </h1>
 
+        <p
+          className="mt-6 w-full rounded-xl border border-cream/30 bg-[rgba(0,0,0,0.28)] px-4 py-3 text-center text-sm leading-relaxed text-cream"
+          role="status"
+        >
+          <span className="font-semibold">The Parent Portal is temporarily paused.</span>{" "}
+          Our database plan has limited space, and it is being used for the school&apos;s
+          Project Day app right now. Sign-in will be back soon. Sorry for the inconvenience.
+        </p>
+
         <div className="mt-9 w-full rounded-2xl border border-cream/15 bg-[rgba(0,0,0,0.16)] p-6 shadow-[0_24px_60px_-30px_rgba(0,0,0,0.8)] backdrop-blur-[2px]">
           <div className="flex gap-1 rounded-lg border border-cream/15 bg-[rgba(0,0,0,0.18)] p-1" role="tablist">
             {TABS.map((tab) => (
